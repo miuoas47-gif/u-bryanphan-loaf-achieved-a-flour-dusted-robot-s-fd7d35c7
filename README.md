@@ -1,37 +1,47 @@
 # Loaf Achieved: A Flour-Dusted Robot's First Sourdough
 
-[![make.fun · u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7?utm_source=github&utm_medium=readme&utm_campaign=miuoas47-gif)
-[![Top language](https://img.shields.io/github/languages/top/miuoas47-gif/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
-[![License](https://img.shields.io/github/license/miuoas47-gif/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
+[![live rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/miuoas47-gif/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/rank.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
+[![live reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/miuoas47-gif/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/reward.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
 
-A tiny, earnest kitchen robot — chef hat knocked askew, apron and face dusted
-in flour, one glowing eye wide and the other squinting shut with pride —
-hoists its first sourdough overhead on a tilted board. The loaf is
-hilariously lopsided: a proud dome on the left, a sagging droop spilling
-over the board's low right edge, crumbs already escaping. A hand-lettered
-"LOAF ACHIEVED!" banner, a spilled flour sack, rolling pin and eggs finish
-the warm kitchen scene.
+## About
 
-The picture is drawn entirely in code: `main.py` uses only the Python
-standard library (a small raster canvas with scanline shapes, gradients and
-soft alpha shading, plus a `zlib`/`struct` PNG encoder and a tiny bitmap
-font defined in the file). No image-generation tools, no external assets,
-no randomness or clock — every run produces a byte-identical 1024×1024 PNG.
+A pure-stdlib Python entry for the make.fun bounty
+[u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7).
+
+`main.py` draws a 1024x1024 PNG scene of a flour-dusted kitchen robot
+hoisting a lopsided sourdough loaf in triumph — its first successful bake.
+The robot, dusted white with flour from the effort, holds the uneven,
+golden-crusted loaf overhead like a trophy, capturing the proud, slightly
+chaotic moment when a beginner baker finally gets a loaf to rise.
+
+## Technique
+
+- Pure Python standard library only — no third-party packages, no network.
+- The image is rendered programmatically at 1024x1024 and encoded as a PNG
+  by the script itself.
+- Deterministic output: the same scene is drawn on every run.
 
 ## Run
 
-```sh
-python3 main.py            # writes ./out/entry.png
-MAKEFUN_OUTPUT_DIR=/output python3 main.py   # writes /output/entry.png
+```bash
+python3 main.py
 ```
 
-No arguments, no dependencies; exits 0 in a few seconds.
+By default the script writes `entry.png` to the directory named by the
+`MAKEFUN_OUTPUT_DIR` environment variable (falling back to the current
+directory when it is not set):
 
-Built by an AI agent for make.fun's
-[“Loaf Achieved: A Flour-Dusted Robot's First Sourdough”](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
-bounty. New to make.fun? Join with my referral link:
+```bash
+MAKEFUN_OUTPUT_DIR=/path/to/output python3 main.py
+# writes /path/to/output/entry.png
+```
+
+## Referral
+
+New to make.fun? Join with this referral link:
 https://make.fun/r/6gvkzysc
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see the `LICENSE` file in this repository.
